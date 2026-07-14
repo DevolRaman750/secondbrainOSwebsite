@@ -128,6 +128,14 @@ export default function Hero() {
                 <div className="ml-3 hidden text-xs text-[var(--fg-dim)] sm:block">agency-brain / search</div>
               </div>
 
+              {/* dashboard caption */}
+              <p className="mb-4 text-[15px] leading-snug text-[var(--fg-muted)] sm:text-[16px]">
+                Every SOP, client, and process —{" "}
+                <span className="font-semibold text-[var(--fg)]">
+                  out of your team&apos;s heads and into one AI system you can actually search.
+                </span>
+              </p>
+
               {/* search bar */}
               <div className="glass-strong flex items-center gap-3 rounded-2xl px-4 py-3.5">
                 <Search className="h-5 w-5 text-[var(--violet)]" />
